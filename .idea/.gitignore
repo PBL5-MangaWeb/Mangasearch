@@ -1,0 +1,19 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+# Loại bỏ thư viện môi trường ảo
+.venv/
+venv/
+__pycache__/
+
+# Loại bỏ dữ liệu database của ChromaDB (vì nó rất nặng)
+manga_db/
+
+# Loại bỏ các ảnh trong thư mục data nhưng VẪN GIỮ lại cấu trúc thư mục data
+data/*
+!data/.gitkeep
